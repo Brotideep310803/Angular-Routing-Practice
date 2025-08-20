@@ -1,0 +1,21 @@
+.body{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* overflow: hidden; */
+}
+
+.inner-body{
+  margin-top: 6%;
+  border: 3px solid black;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+  width: 50%;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+
+}

@@ -1,0 +1,46 @@
+.news-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  overflow-y: auto;
+}
+
+.news-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.news-card {
+  background-color: #fdfdfd;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.3s ease;
+}
+
+.news-card:hover {
+  border-color: black;
+}
+
+.news-headline {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  color: #222;
+}
+
+.news-description {
+  font-weight: 600;
+}
+
+.news-time {
+  display: block;
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: #888;
+}

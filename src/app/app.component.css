@@ -1,0 +1,80 @@
+
+.nav-bar{
+  margin-top: 0px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #385573;
+  flex-wrap: nowrap;
+  height: 10vh;
+  width: 100%;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+button{
+  width: 10%;
+  height: 50%;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover{
+  border: 2px solid #d19b3d;
+}
+
+
+
+  .nav-bar {
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #385573;
+    height: 10vh;
+    width: 100%;
+    flex-wrap: nowrap;
+    padding: 0 1rem;
+  }
+
+  .poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  button {
+    width: 10%;
+    height: 50%;
+    border: none;
+    border-radius: 5px;
+    min-width: 80px;
+  }
+
+  button:hover {
+    border: 2px solid #d19b3d;
+  }
+
+
+  @media (max-width: 600px) {
+    .nav-bar {
+      flex-direction: column;
+      height: auto;
+      padding: 1rem 0;
+      gap: 1rem;
+    }
+
+    button {
+      width: 60%;
+      height: 40px;
+    }
+  }
+
+
+
+
